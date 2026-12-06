@@ -17,7 +17,7 @@ source:
     - sanity-check-ci.patch
 
 build:
-  number: 0
+  number: 1
   skip: not linux
 
 requirements:
